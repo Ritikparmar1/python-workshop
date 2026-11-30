@@ -1,0 +1,18 @@
+Java Script:-
+It is a client side scripting language.
+javascript is use for validation animation and effect.
+types of javascript:-
+1. internal js:- within a webpage
+2. external js:- within a project
+
+1. Internal JS:- within a webpage
+<script>
+    //write js code here
+</script>
+===================================
+javascript event:-
+event is an action. when action is occurs in a program it called a function.
+types of javascript event
+------------
+1. onclick()
+

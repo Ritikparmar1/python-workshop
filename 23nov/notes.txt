@@ -1,0 +1,39 @@
+dictionary comprehension
+its a consice sigle line construct for creating a new dictionary from an iterable. 
+it replaces multiline code.
+syntax
+refrence={key expression: value expression for item in iterable}
+refrence={key expression: value expression}
+
+
+====================================
+fstring(formated string literals)
+fstring are standard,fastest & ,most readable way to embaded variables and expression directly inside python string.
+
+============================
+scope of variables
+1. local
+2. global
+===================================
+lambda function in python
+its a asynchrounous function in python  that contain only one expression. its used when we need a small function for short task.
+syntax lambda arguments:expression
+===================================
+iterator in python
+its an object in python that allow us to access 1 by 1 values from a collection such as list, tuple, string, add dictionary.
+iter()
+next()
+=====================================
+generator in python
+it is a special type  of generator that return values one at a time instead of returning multiple values.Gentator use yield keyword
+instead of return.
+===================================================
+Inheritance
+types of Inheritance
+===================
+constructor is a special member function it is special because when we create object of class constructor defination is directly called
+__init__()
+it is a magic method to create a constructor
+constructor is used to define
+destructor is used to destroy class
+__del__()

@@ -1,0 +1,84 @@
+
+
+            #maindiv
+            {
+                width: 900px;
+                margin: auto;
+            }
+            #header
+            {
+                background:hotpink;
+                height: 180px;
+            }
+            #menu
+            {
+                background:rgb(143, 105, 255);
+                height: 40px;
+            }
+            #content1
+            {
+                background:rgb(28, 80, 80);
+                height: 400px;
+                position: relative;
+                width: 40%;
+                float:left;
+
+            }
+              #content2
+            {
+                background:rgb(57, 5, 142);
+                height: 400px;
+                
+                width: 60%;
+                float:right;
+                position: relative;
+                
+            }
+              #content3
+            {
+                background:rgb(57, 5, 142);
+                height: 400px;
+                
+               
+                
+            }
+             #footer
+            {
+                background:rgb(10, 184, 184);
+                height: 30px;
+            }
+            img
+            {
+                height: 120px;
+                width: 140px;
+                margin-top: 30px;
+                margin-left: 40px;
+            }
+            span
+            {
+                color:white;
+                position:absolute;
+                margin-top: 30px;
+                margin-left: 150px;
+                font-size: 40px;
+                font-weight: bold;
+                font-style: italic;
+            }
+            a
+            {
+                color:white;
+                margin-right: 40px;
+                font-size: 20px;
+                text-decoration: none;
+            }
+            p
+            {
+                font-size: 16px;
+                font-style: italic;
+                margin-left: 15px;
+                margin-right: 10px;
+                text-align: justify;
+            }
+
+        
+     

@@ -1,0 +1,44 @@
+===============================================================================================
+Html is hyper text modeling language 
+It  is a designing language used for design web pages 
+1. it is an error free language.
+2.Html pages run on broweser
+3. html easily integrated with any programing language like java python .net etc
+
+HTML tag:-
+it is a code which is returning java script and it has pre-define meaning.
+html tag written inside angular brackets <tagname>
+types of tag
+1. paired tag -need opening and closing
+2. unpaired tag - need only opening
+=======================================
+DHTML(Dynamic hyper text markup language):-
+DHTML provides tag by which we can take inputs from user at runtime.
+types of control
+-----------------------------
+A. Text control
+  i.  text
+ ii.  email
+ iii. url
+  iv. password
+  v.  <textarea></textarea>
+
+B. selection control
+ 1. date
+ 2. number
+ 3. radio button
+ 4. check box
+ 5. combo box
+ 6. list box
+
+ C. file control
+ 1. file
+
+ D. button control
+ 1. button<client side>
+ 2. reset <clear fields>
+ 3. submit<server side>
+
+ Note:-all the control designed with the help of input tag except all the text textarea combobox and listbox
+ input is empty tag it has type property
+ 

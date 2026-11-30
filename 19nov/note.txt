@@ -1,0 +1,33 @@
+File handling:-
+by file handling we can store any information in form of file
+for file handling python provide function
+1.open():-
+by this function we can create a new file or open an existing file.
+syntax
+filepointer=open ("path",mode)
+file mode
+w-for write
+r-for read
+a-for append
+2.write():- for writing content in a file.
+syntax filepointer.write(data)
+
+3.read():- for read content from a file.
+syntax return str=filepointer.read(length)
+ 
+ read() use with or without passing parameter.
+ here we can pass length of character in numbers.
+ 
+ 4 close() for close an open file 
+ syntax 
+ filepointer.close()
+ =====================================
+ Difference between close() function and closed property
+ close():- close is function for close an open file.
+ closed():- its an argument/property which is used to check whether the file is closed of not
+ ==========================
+ 5. readline():-
+ this function read only single line of specified file.
+ return str=filepointer.readline()
+ 6.
+ readlines():- this function read all content of specified file.this function returns a list containing each line as list data/ item.

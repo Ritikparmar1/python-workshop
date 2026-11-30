@@ -1,0 +1,18 @@
+4.multilevel inheritance
+ base class
+    |
+ derived1
+    |
+ derived2
+    |
+ derived......N
+
+ 5. hybrid inheritance
+ A
+ |
+ B  D
+ | /
+ C
+ ==================================================
+ function overloading 
+ c:/>pip3 install multipledisptch

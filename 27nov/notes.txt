@@ -1,0 +1,17 @@
+CSS(Cascadding Style sheet)
+CSS is use for styling your webpage
+Css provides porperties + values which make our webpage attractive.
+types of Css
+------------
+1. inline css:- inside the tag
+2. internal css:- within a webpage
+3.external css:- within a project
+
+1. inline css:- inside the tag
+syntax
+<tag style="property:value; property:value;...">
+exp.
+<p syle="background:red">para tag</p>
+==================================================================
+CSS Box Model:-
+Css box model is a collection of boxes.which design with<div> tag. it includes porperties like marging,border,padding and inside padding we write content.

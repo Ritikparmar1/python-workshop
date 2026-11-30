@@ -26,3 +26,23 @@ wap for swapping of two number with or without using third variable
 3.find 1 max and second max in list
 4.find duplicate element in list
 5.find sum and product of list element
+
+============================================================================
+03 november
+1.apply all list method in tuple
+2.count duplicate data in tuple 
+3.find the maximum and minimum in tuple without using number function
+4.what is pvm?
+5.what is id()
+6.apply slicing in given data 
+a=["a","b","c","d","e"]
+7. identity operator
+8.membership operator
+==============================================================================
+18 november
+ Write all programs using function
+ 1.wap for check palindrome no.
+ 2.wap for check string palindromeor not
+ 3. wap for reverse of any digit no,
+ 4.wap for check year is leap year or not
+ 5.wap for generate fibonacci series

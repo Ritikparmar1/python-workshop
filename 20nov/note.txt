@@ -1,0 +1,43 @@
+conetent specified file. this function returns a list containing each line as list data/item.
+return str=filepointer.readlines()
+7.writeless():-
+this function is used to write list data in a file. return int=filepointer.writeless
+=================================================================
+os module
+import os 
+1. os.path.exists("filename"):-for check file exists or not on specified path.
+2. os.remove():- for remove a file.
+   os.remove("filename")
+3.os.rmdir():- for remove folder.
+   os.rmdir("foldername")
+========================================
+Exception Handling in python
+Error and Exception can lead to program failure or unexpected behaviour, here python comes with a set of toolls to manage Exception/
+Both Error and Exception occurs during the execution of program/
+we can handle exception by using try and except block
+
+try:-inside the try block we can write any statement or business logic.
+except:-if the code contain any exception it will catch by except block.
+else:-of code not contain any exception than else block will be executed.(optional block)
+
+finally:- this block executes the code always.(optional block)
+
+syntax
+try: 
+ #statement or logic 
+ except <exceptionname>:
+ #statement
+else:#optional block
+ #statement or logic
+finally:#optional block
+ #statement
+====================================================================================
+Types of exception classes
+-------------------------------------
+1. ZerpDivisionError:- tjos execption is occurs when any no. is divided by zero.
+2. NameError:- this exception is occurs when reference/variable is undefined.
+3. IndexError:- this execption is occurs when index is out of range.
+4. KeyError:-this exception is occurs when index/key is not available in given collection.
+5. IndentationError:-when identation is missing.
+6. FileNotFoundError:- when file does not exists in the specified path this execption is occurs.
+7. ModuleNotFoundError:- if the given module is not available in the python.

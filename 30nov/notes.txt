@@ -1,0 +1,18 @@
+Regular expression:-
+Regular expression is a sequence of char+num+symbols,its a search pattern, which check the given data is in correct format or not.
+for regular expression use site - regexlib.com
+ test():- its a predefined function in js to check the regualr expression on dhtml contro.
+  standard regular expression list
+  ------------------------------
+  1.only character /^[a-z A-Z]+$/
+
+  2.indian mobile number
+  /^[6-9]\d{9}$/
+   
+  3.for password
+  /^[a-zA-Z0-9!@#$&_*]+$/
+
+  4.strong password
+  /^(?=.*[a-z])(?=.[A-Z])(?=. *\d)(?=. *[@$!%*?&])[A-Za-z/d@$!%*?$]{8,13}$/
+  exp.
+  Abcde1234$

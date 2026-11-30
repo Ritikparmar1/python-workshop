@@ -1,0 +1,1 @@
+python -u "c:\python trannie\19nov\demo5.py"python -u "c:\python trannie\19nov\demo6.py"
